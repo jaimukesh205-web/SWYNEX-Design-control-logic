@@ -1,0 +1,2 @@
+job_id,station,arrival_min,process_min,priority
+JOB-SYN-201,Station 3,70,8,high
